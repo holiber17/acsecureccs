@@ -1,430 +1,361 @@
 <!doctype html>
 <html lang="es">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ACSECURECCS · Seguridad, redes, Starlink y soporte técnico</title>
-<meta name="description" content="Seguridad inteligente (CCTV, control de acceso, cercos eléctricos y alarmas), redes Wi‑Fi, instalación de Starlink y soporte técnico de computadoras. Escríbenos al 0424 181 71 97.">
-<meta property="og:title" content="ACSECURECCS · Soluciones tecnológicas">
-<meta property="og:description" content="Seguridad inteligente (CCTV, control de acceso, cercos eléctricos y alarmas), redes Wi‑Fi, instalación de Starlink y soporte técnico de computadoras. Escríbenos al 0424 181 71 97.">
-<meta property="og:type" content="website">
-<meta property="og:image" content="seguridad.jpg">
-<meta name="theme-color" content="#060A18">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2216%22 fill=%22%231F5BF0%22/%3E%3Cpath d=%22M16 13v13M11 26l5-14 5 14%22 stroke=%22white%22 stroke-width=%222.5%22 fill=%22none%22 stroke-linecap=%22round%22/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=Barlow:wght@400;500;600&amp;display=swap" rel="stylesheet">
-<style>
-body{margin:0;background:#060A18}
-a{color:#7FB2FF}a:hover{color:#B9D4FF}
-a:focus-visible,button:focus-visible{outline:3px solid #7FB2FF;outline-offset:3px}
-html{scroll-behavior:smooth}
-@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
-</style>
-<style>
-
-.cz{--hielo:#f5f7fa;--grafito:#10151f;--azul:#1f5bf0;--azul-claro:#e6eeff;--wa:#25d366;--borde:#d5dce9;--gris:#586277;--sans:system-ui,-apple-system,'Segoe UI',sans-serif}
-.cz *,.cz *::before,.cz *::after{box-sizing:border-box}
-.cz img{display:block;max-width:100%}
-.cz p{margin:0}
-.cz h1,.cz h2,.cz h3{margin:0;font-weight:800;letter-spacing:-.025em;line-height:1.04;text-wrap:balance}
-.cz a:focus-visible,.cz input:focus-visible+.op__caja{outline:3px solid var(--azul);outline-offset:3px}
-.cz .cont{max-width:1288px;margin-inline:auto;padding-inline:24px}
-@media (max-width:520px){.cz .cont{padding-inline:18px}}
-.cz .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-@media (prefers-reduced-motion:reduce){.cz{scroll-behavior:auto}
-.cz, .cz *{transition:none!important;animation:none!important}}
-.cz .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 28px;border-radius:12px;background:var(--wa);color:#062b14;font:inherit;font-weight:700;font-size:18px;text-decoration:none;border:0;cursor:pointer}
-.cz .btn:hover{background:#3ae07c}
-.cz .btn--oscuro{background:var(--grafito);color:#fff}
-.cz .btn--oscuro:hover{background:#26304a}
-.cz .cab{padding-block:18px}
-.cz .cab .cont{display:flex;align-items:center;justify-content:space-between;gap:16px}
-.cz .marca{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--grafito);font-weight:800;font-size:20px;letter-spacing:-.02em}
-.cz .marca span{width:40px;height:40px;border-radius:10px;background:var(--azul);display:grid;place-items:center}
-.cz .cab__tel{color:var(--grafito);font-weight:700;text-decoration:none;padding:10px 0}
-.cz .cab__tel:hover{color:var(--azul)}
-.cz .hero__fila{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px 72px;padding-block:32px 88px;align-items:start}
-.cz .hero h1{font-size:clamp(2.4rem,5.4vw,4.6rem)}
-.cz .hero__texto{display:flex;flex-direction:column;gap:24px}
-.cz .hero__texto>p{font-size:19px;color:var(--gris);max-width:32em}
-.cz .opciones{border:0;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.cz .op{display:block;cursor:pointer}
-.cz .op input{position:absolute;opacity:0;width:1px;height:1px}
-.cz .op__caja{display:flex;flex-direction:column;gap:4px;height:100%;padding:18px 18px 18px 56px;position:relative;background:#fff;border:2px solid var(--borde);border-radius:14px;transition:border-color .15s,background .15s}
-.cz .op__caja::before{content:"";position:absolute;left:18px;top:20px;width:24px;height:24px;border-radius:7px;border:2px solid #9aa6bf;background:#fff}
-.cz .op__caja b{font-size:19px;letter-spacing:-.01em}
-.cz .op__caja small{font-size:14px;color:var(--gris);line-height:1.35}
-.cz .op:hover .op__caja{border-color:#9db8f7}
-.cz .op input:checked+.op__caja{border-color:var(--azul);background:var(--azul-claro)}
-.cz .op input:checked+.op__caja::before{background:var(--azul) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/16px no-repeat;border-color:var(--azul)}
-.cz .hero__acc{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px}
-.cz .hero__acc span{font-size:15px;color:var(--gris)}
-.cz .tel{margin:0 auto;width:100%;max-width:380px;background:#0e1623;border-radius:34px;padding:12px;box-shadow:0 30px 60px rgba(16,21,31,.22)}
-.cz .tel__pantalla{background:#e9e1d6;border-radius:24px;overflow:hidden;min-height:470px;display:flex;flex-direction:column}
-.cz .tel__barra{background:#0b6b56;color:#fff;padding:14px 18px;display:flex;align-items:center;gap:12px}
-.cz .tel__barra span{width:38px;height:38px;border-radius:50%;background:var(--azul);display:grid;place-items:center;flex-shrink:0}
-.cz .tel__barra b{display:block;line-height:1.15}
-.cz .tel__barra small{display:block;font-size:13px;opacity:.85}
-.cz .tel__chat{flex:1;padding:22px 16px;display:flex;flex-direction:column;justify-content:flex-end}
-.cz .burbuja{align-self:flex-end;max-width:86%;background:#d9fdd3;color:#111;border-radius:14px 14px 2px 14px;padding:10px 14px 8px;font-size:16px;line-height:1.4;box-shadow:0 1px 1px rgba(0,0,0,.12)}
-.cz .burbuja small{display:block;text-align:right;font-size:11px;color:#667781;padding-top:2px}
-.cz .tel__pie{padding:12px 16px 16px;font-size:13px;color:#4d5a63;text-align:center}
-@media (max-width:900px){.cz .hero__fila{grid-template-columns:minmax(0,1fr);padding-bottom:56px}
-.cz .tel{max-width:360px}}
-@media (max-width:520px){.cz .opciones{grid-template-columns:minmax(0,1fr)}}
-.cz .sec{padding-block:72px}
-.cz .sec>.cont>h2{font-size:clamp(2rem,4vw,3.2rem);margin-bottom:36px}
-.cz .mosaico{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
-.cz .ficha{position:relative;border-radius:20px;overflow:hidden;background:var(--grafito);color:#fff;min-height:380px;display:flex;flex-direction:column;justify-content:flex-end;grid-column:span 3}
-.cz .ficha--alta{grid-row:span 2;min-height:560px}
-.cz .ficha img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.cz .ficha::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,12,22,0) 25%,rgba(8,12,22,.92) 100%)}
-.cz .ficha__texto{position:relative;z-index:1;padding:26px;display:flex;flex-direction:column;gap:10px}
-.cz .ficha h3{font-size:clamp(1.6rem,2.6vw,2.2rem)}
-.cz .ficha p{color:#dbe4ff;font-size:16px;max-width:30em}
-.cz .ficha ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px 8px}
-.cz .ficha li{font-size:14px;background:rgba(255,255,255,.16);border-radius:999px;padding:4px 12px;backdrop-filter:blur(4px)}
-.cz .ficha a{align-self:flex-start;margin-top:6px;color:#fff;font-weight:700;text-underline-offset:5px}
-.cz .ficha--split{grid-column:1/-1;min-height:0;display:grid;grid-template-columns:320px minmax(0,1fr);align-items:stretch;justify-content:stretch}
-.cz .ficha--split::after{display:none}
-.cz .ficha--split img{position:static;width:320px;height:100%;max-height:460px;min-height:340px;object-position:50% 20%}
-.cz .ficha--split .ficha__texto{justify-content:center;padding:36px}
-@media (max-width:900px){.cz .ficha--split{grid-template-columns:minmax(0,1fr)}
-.cz .ficha--split img{width:100%;height:320px;max-height:none;min-height:0;object-position:50% 25%}
-.cz .mosaico{grid-template-columns:minmax(0,1fr)}
-.cz .ficha,.cz .ficha--alta{grid-column:auto;grid-row:auto;min-height:400px}}
-.cz .sr{position:absolute}
-
-.cz{--hielo:#0A1128;--grafito:#EAF0FF;--azul:#2F7BFF;--azul-claro:#142a63;--borde:#1E3474;--gris:#A9B8DC;--sans:'Barlow',system-ui,sans-serif;font-family:var(--sans);font-size:17px;line-height:1.55;background:var(--hielo);color:var(--grafito);border-top:1px solid #16224A}
-.cz h2{font-family:'Barlow Condensed',sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:-.5px;line-height:.95;font-size:clamp(2.6rem,5.4vw,4.6rem);margin:0}
-.cz .hero__fila{padding-block:72px 80px;align-items:center}
-.cz .hero__texto>p{color:#B4C3E6;font-size:20px;margin:0}
-.cz .op__caja{background:#0B1330;border-color:#1E3474}
-.cz .op__caja::before{background:#0B1330;border-color:#4C69B8}
-.cz .op:hover .op__caja{border-color:#5B9BFF}
-.cz .op__caja small{color:#A9B8DC}
-.cz .btn{border-radius:999px;color:#04210F;min-height:52px}
-.cz a:focus-visible,.cz input:focus-visible+.op__caja{outline:3px solid #7FB2FF;outline-offset:3px}
-.cz .tel{box-shadow:0 30px 80px rgba(31,91,240,.35);border:1px solid #1E3474;background:#04070F}
-</style>
-</head>
-<body>
-<div style="font-family: 'Barlow', system-ui, sans-serif; color: #EAF0FF; background: #060A18; font-size: 17px; line-height: 1.55; overflow: hidden">
-
-<!-- Header -->
-<header style="border-bottom: 1px solid #16224A; background: #060A18">
-<div style="max-width: 1240px; margin: 0 auto; padding: 18px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
-<a href="#inicio" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #EAF0FF">
-<span style="width: 46px; height: 46px; border-radius: 50%; background: #1F5BF0; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 24px rgba(47,123,255,.55)">
-<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v12"></path><path d="M8 21l4-12 4 12"></path><path d="M8.5 5.5a5 5 0 0 1 7 0"></path><path d="M6 3a8.5 8.5 0 0 1 12 0"></path><circle cx="12" cy="8" r="1"></circle></svg>
-</span>
-<span style="display: flex; flex-direction: column; line-height: 1.1">
-<span style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 24px; letter-spacing: .5px; text-transform: uppercase">@acsecureccs</span>
-<span style="font-size: 13px; color: #7FB2FF">Soluciones tecnológicas</span>
-</span>
-</a>
-<nav aria-label="Principal" style="display: flex; flex-wrap: wrap; gap: 8px 28px; font-weight: 500; font-size: 16px">
-<a href="#seguridad" style="color: #C9D6F5; text-decoration: none; padding: 10px 0">Seguridad</a>
-<a href="#wifi" style="color: #C9D6F5; text-decoration: none; padding: 10px 0">Redes Wi‑Fi</a>
-<a href="#starlink" style="color: #C9D6F5; text-decoration: none; padding: 10px 0">Starlink</a>
-<a href="#soporte" style="color: #C9D6F5; text-decoration: none; padding: 10px 0">Soporte técnico</a>
-<a href="#contacto" style="color: #C9D6F5; text-decoration: none; padding: 10px 0">Contacto</a>
-</nav>
-<a href="https://wa.me/584241817197" style="display: inline-flex; align-items: center; gap: 10px; background: #25D366; color: #04210F; font-weight: 600; text-decoration: none; padding: 12px 20px; border-radius: 999px; min-height: 44px; box-sizing: border-box">
-<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#04210F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.7-5A8.5 8.5 0 1 1 8 19.3L3 21z"></path><path d="M9 9.5c.3 1.8 1.7 3.6 3.5 4.5l1.2-1.1 2 .9c-.2 1-1 1.7-2 1.7-3.3 0-6.4-3.1-6.4-6.4 0-1 .7-1.8 1.7-2l.9 2L9 9.5z"></path></svg>
-0424 181 71 97
-</a>
-</div>
-</header>
-
-<!-- Hero -->
-<section id="inicio" style="position: relative; background: radial-gradient(900px 500px at 85% 20%, rgba(31,91,240,.28), transparent 70%)">
-<div style="max-width: 1240px; margin: 0 auto; padding: 64px 24px 72px; display: flex; flex-wrap: wrap; align-items: center; gap: 48px">
-<div style="flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
-<h1 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: clamp(3rem, 6.2vw, 5.4rem); line-height: .95; letter-spacing: -.5px; text-transform: uppercase">Protegemos y conectamos lo que más te importa</h1>
-<p style="margin: 0; font-size: 20px; color: #B4C3E6; max-width: 34em">Cámaras, control de acceso, cercos eléctricos y alarmas. Wi‑Fi que llega a toda tu casa. Internet satelital Starlink donde otros no llegan. Reparación y mantenimiento de computadoras, con más de 20 años de experiencia.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 14px">
-<a href="https://wa.me/584241817197?text=Hola%2C%20quiero%20una%20cotizaci%C3%B3n" style="display: inline-flex; align-items: center; gap: 10px; background: #25D366; color: #04210F; font-weight: 600; font-size: 18px; text-decoration: none; padding: 16px 26px; border-radius: 999px">Pide tu cotización por WhatsApp</a>
-<a href="#seguridad" style="display: inline-flex; align-items: center; color: #EAF0FF; font-weight: 600; font-size: 18px; text-decoration: none; padding: 15px 26px; border-radius: 999px; border: 1.5px solid #2F4E9E">Ver servicios</a>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 12px 32px; color: #C9D6F5; font-size: 15px; padding-top: 8px">
-<span style="display: flex; align-items: center; gap: 8px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5B9BFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"></path></svg>Atención rápida</span>
-<span style="display: flex; align-items: center; gap: 8px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5B9BFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"></path><path d="M8.5 12l2.5 2.5 4.5-5"></path></svg>Servicio garantizado</span>
-<span style="display: flex; align-items: center; gap: 8px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5B9BFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"></path><rect x="3" y="14" width="4" height="6" rx="1.5"></rect><rect x="17" y="14" width="4" height="6" rx="1.5"></rect></svg>Soporte postventa</span>
-</div>
-</div>
-<div style="flex: 1 1 360px; min-width: 0; display: flex; justify-content: center">
-<img src="seguridad.jpg" alt="Cámara de seguridad, control de acceso biométrico y cerco eléctrico instalados en una casa" style="width: 100%; max-width: 440px; height: auto; border-radius: 28px; border: 1px solid #1E3474; box-shadow: 0 30px 80px rgba(31,91,240,.35)">
-</div>
-</div>
-<!-- Service switcher strip -->
-<div style="max-width: 1240px; margin: 0 auto; padding: 0 24px 64px">
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1px; background: #1A2A5C; border: 1px solid #1A2A5C; border-radius: 20px; overflow: hidden">
-<a href="#seguridad" style="background: #0B1330; padding: 24px 26px; text-decoration: none; color: #EAF0FF; display: flex; flex-direction: column; gap: 6px">
-<span style="font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 26px">Seguridad inteligente</span>
-<span style="color: #A9B8DC; font-size: 15px">CCTV, acceso biométrico, cercos y alarmas GSM</span>
-</a>
-<a href="#wifi" style="background: #0B1330; padding: 24px 26px; text-decoration: none; color: #EAF0FF; display: flex; flex-direction: column; gap: 6px">
-<span style="font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 26px">Redes y Wi‑Fi</span>
-<span style="color: #A9B8DC; font-size: 15px">Cobertura total, cableado y diagnóstico de fallas</span>
-</a>
-<a href="#starlink" style="background: #0B1330; padding: 24px 26px; text-decoration: none; color: #EAF0FF; display: flex; flex-direction: column; gap: 6px">
-<span style="font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 26px">Starlink</span>
-<span style="color: #A9B8DC; font-size: 15px">Instalación en viviendas y vehículos, pago en bolívares</span>
-</a>
-<a href="#soporte" style="background: #0B1330; padding: 24px 26px; text-decoration: none; color: #EAF0FF; display: flex; flex-direction: column; gap: 6px">
-<span style="font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 26px">Soporte técnico</span>
-<span style="color: #A9B8DC; font-size: 15px">Reparación, mantenimiento y Windows, a domicilio</span>
-</a>
-</div>
-</div>
-</section>
-
-<!-- Seguridad -->
-<section id="seguridad" style="background: #0A1128; border-top: 1px solid #16224A">
-<div style="max-width: 1240px; margin: 0 auto; padding: 88px 24px; display: flex; flex-direction: column; gap: 48px">
-<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px">
-<h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: clamp(2.4rem, 4.6vw, 3.8rem); line-height: 1; text-transform: uppercase; max-width: 15em">Seguridad inteligente para tu familia</h2>
-<p style="margin: 0; color: #B4C3E6; max-width: 28em">Protección total y tranquilidad real: vigila, controla y recibe alertas de tu casa desde el celular.</p>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: stretch">
-<div style="flex: 999 1 520px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px">
-<div style="background: #0F1A3D; border: 1px solid #1E3474; border-radius: 18px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
-<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#5B9BFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7l13-3 2 6-13 3z"></path><path d="M7 12l1 4"></path><path d="M4 18h6"></path><path d="M18 8l3-1v4l-3 1"></path></svg>
-<h3 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 24px">Sistemas CCTV HD/IP</h3>
-<p style="margin: 0; color: #A9B8DC; font-size: 15px">Instalación y soporte de cámaras con visión nocturna y acceso remoto.</p>
-</div>
-<div style="background: #0F1A3D; border: 1px solid #1E3474; border-radius: 18px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
-<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#5B9BFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 11V7a4 4 0 0 1 8 0"></path><path d="M6 11h12v9H6z"></path><path d="M12 14v3"></path></svg>
-<h3 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 24px">Control de acceso biométrico y RFID</h3>
-<p style="margin: 0; color: #A9B8DC; font-size: 15px">Huella, tarjeta o clave para puertas de casas, oficinas y edificios.</p>
-</div>
-<div style="background: #0F1A3D; border: 1px solid #1E3474; border-radius: 18px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
-<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#5B9BFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3v18"></path><path d="M20 3v18"></path><path d="M4 7h16"></path><path d="M4 12h16"></path><path d="M4 17h16"></path><path d="M13 5l-2 4h3l-2 4"></path></svg>
-<h3 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 24px">Cercos eléctricos</h3>
-<p style="margin: 0; color: #A9B8DC; font-size: 15px">Perímetro protegido con instalación segura y señalizada.</p>
-</div>
-<div style="background: #0F1A3D; border: 1px solid #1E3474; border-radius: 18px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
-<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#5B9BFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"></path><path d="M5 10v10h14V10"></path><path d="M10 15a2 2 0 0 1 4 0v5h-4z"></path></svg>
-<h3 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 24px">Alarmas residenciales GSM</h3>
-<p style="margin: 0; color: #A9B8DC; font-size: 15px">Sensores y panel que te avisan al celular cuando algo pasa.</p>
-</div>
-</div>
-<figure style="flex: 1 1 340px; min-width: 0; margin: 0; background: #0F1A3D; border: 1px solid #1E3474; border-radius: 18px; overflow: hidden; display: flex; flex-direction: column">
-<img loading="lazy" src="equipos.jpg" alt="Panel de alarma, app de monitoreo en el celular y sensor de movimiento" style="width: 100%; height: auto; display: block">
-<figcaption style="padding: 22px 24px; display: flex; flex-direction: column; gap: 6px">
-<span style="font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 24px">Monitoreo remoto desde tu celular</span>
-<span style="color: #A9B8DC; font-size: 15px">Cámaras, alarmas, accesos y eventos en una sola app.</span>
-</figcaption>
-</figure>
-</div>
-<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; padding: 28px 32px; border-radius: 20px; background: #1440B8">
-<span style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: clamp(1.8rem, 3.4vw, 2.6rem); text-transform: uppercase; line-height: 1">Protege tu hogar hoy</span>
-<a href="https://wa.me/584241817197?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20sistemas%20de%20seguridad" style="display: inline-flex; align-items: center; background: #FFFFFF; color: #0B2A86; font-weight: 600; font-size: 17px; text-decoration: none; padding: 14px 24px; border-radius: 999px">Cotizar mi sistema de seguridad</a>
-</div>
-</div>
-</section>
-
-<!-- Wi-Fi -->
-<section id="wifi" style="background: #060A18; border-top: 1px solid #16224A">
-<div style="max-width: 1240px; margin: 0 auto; padding: 88px 24px; display: flex; flex-direction: column; gap: 48px">
-<div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
-<div style="flex: 999 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
-<h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: clamp(2.4rem, 4.6vw, 3.8rem); line-height: 1; text-transform: uppercase">¿Problemas con tu Wi‑Fi?</h2>
-<p style="margin: 0; color: #B4C3E6; max-width: 30em">Un ingeniero experto en redes revisa tu casa u oficina y deja una red estable, rápida y segura.</p>
-<ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px">
-<li style="display: flex; align-items: center; gap: 12px; padding: 14px 16px; border-radius: 14px; background: #1A0F1A; border: 1px solid #4A1E2E; color: #FFC9C9"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF8A8A" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12"></path><path d="M18 6L6 18"></path></svg>Señal débil</li>
-<li style="display: flex; align-items: center; gap: 12px; padding: 14px 16px; border-radius: 14px; background: #1A0F1A; border: 1px solid #4A1E2E; color: #FFC9C9"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF8A8A" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12"></path><path d="M18 6L6 18"></path></svg>Internet lento</li>
-<li style="display: flex; align-items: center; gap: 12px; padding: 14px 16px; border-radius: 14px; background: #1A0F1A; border: 1px solid #4A1E2E; color: #FFC9C9"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF8A8A" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12"></path><path d="M18 6L6 18"></path></svg>Se desconecta a cada rato</li>
-<li style="display: flex; align-items: center; gap: 12px; padding: 14px 16px; border-radius: 14px; background: #1A0F1A; border: 1px solid #4A1E2E; color: #FFC9C9"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF8A8A" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12"></path><path d="M18 6L6 18"></path></svg>La TV no conecta a la red</li>
-</ul>
-</div>
-<div style="flex: 1 1 380px; min-width: 0; position: relative">
-<img loading="lazy" src="wifi.jpg" alt="Familia conectada en la sala con Wi‑Fi estable" style="width: 100%; height: auto; display: block; border-radius: 22px; border: 1px solid #1E3474">
-<span style="position: absolute; left: 16px; bottom: 16px; background: rgba(6,10,24,.85); border: 1px solid #2F4E9E; border-radius: 999px; padding: 8px 16px; font-weight: 600; font-size: 15px">Red estable, rápida y segura</span>
-</div>
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px">
-<div style="border-top: 2px solid #5B9BFF; padding-top: 18px; display: flex; flex-direction: column; gap: 8px">
-<h3 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 24px">Wi‑Fi en toda tu casa</h3>
-<p style="margin: 0; color: #A9B8DC; font-size: 15px">Eliminamos zonas muertas y optimizamos tu red para una conexión estable.</p>
-</div>
-<div style="border-top: 2px solid #5B9BFF; padding-top: 18px; display: flex; flex-direction: column; gap: 8px">
-<h3 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 24px">Puntos de red cableados</h3>
-<p style="margin: 0; color: #A9B8DC; font-size: 15px">Instalación profesional de puntos de red para máximo rendimiento.</p>
-</div>
-<div style="border-top: 2px solid #5B9BFF; padding-top: 18px; display: flex; flex-direction: column; gap: 8px">
-<h3 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 24px">Diagnóstico y solución de fallas</h3>
-<p style="margin: 0; color: #A9B8DC; font-size: 15px">Detectamos y solucionamos lentitud, desconexiones y más.</p>
-</div>
-<div style="border-top: 2px solid #5B9BFF; padding-top: 18px; display: flex; flex-direction: column; gap: 8px">
-<h3 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 24px">Redes para negocios y oficinas</h3>
-<p style="margin: 0; color: #A9B8DC; font-size: 15px">Soluciones a medida para pequeños negocios, oficinas y emprendimientos.</p>
-</div>
-</div>
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px">
-<a href="https://wa.me/584241817197?text=Hola%2C%20tengo%20problemas%20con%20mi%20Wi%E2%80%91Fi" style="display: inline-flex; align-items: center; background: #25D366; color: #04210F; font-weight: 600; font-size: 17px; text-decoration: none; padding: 14px 24px; border-radius: 999px">Contáctame por WhatsApp</a>
-<span style="color: #A9B8DC; font-size: 15px">Experiencia certificada · Venta e instalación de equipos de alta calidad</span>
-</div>
-</div>
-</section>
-
-<!-- Starlink -->
-<section id="starlink" style="background: linear-gradient(180deg, #0A1128 0%, #120F2A 100%); border-top: 1px solid #16224A">
-<div style="max-width: 1240px; margin: 0 auto; padding: 88px 24px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
-<div style="flex: 1 1 380px; min-width: 0">
-<img loading="lazy" src="starlink.jpg" alt="Casa y vehículo con antena Starlink al atardecer" style="width: 100%; height: auto; display: block; border-radius: 22px; border: 1px solid #3A2E6E">
-</div>
-<div style="flex: 999 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
-<h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: clamp(2.4rem, 4.6vw, 3.8rem); line-height: 1; text-transform: uppercase">Internet de alta velocidad en cualquier sitio</h2>
-<p style="margin: 0; color: #B4C3E6; max-width: 30em">Instalamos tu Starlink en casa o en tu vehículo. Tu mundo conectado, sin límites: donde otros no llegan, tú sí.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 10px">
-<span style="padding: 8px 16px; border-radius: 999px; border: 1px solid #3A4E9E; font-size: 15px">Sin límites geográficos</span>
-<span style="padding: 8px 16px; border-radius: 999px; border: 1px solid #3A4E9E; font-size: 15px">Alta velocidad</span>
-<span style="padding: 8px 16px; border-radius: 999px; border: 1px solid #3A4E9E; font-size: 15px">Estabilidad y confiabilidad</span>
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 18px">
-<div style="display: flex; flex-direction: column; gap: 6px">
-<h3 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 22px">Instalación profesional</h3>
-<p style="margin: 0; color: #A9B8DC; font-size: 15px">En viviendas y vehículos.</p>
-</div>
-<div style="display: flex; flex-direction: column; gap: 6px">
-<h3 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 22px">Soporte y asesoría</h3>
-<p style="margin: 0; color: #A9B8DC; font-size: 15px">Acompañamiento técnico personalizado.</p>
-</div>
-<div style="display: flex; flex-direction: column; gap: 6px">
-<h3 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 22px">Gestión de suscripciones</h3>
-<p style="margin: 0; color: #A9B8DC; font-size: 15px">Con facilidades de pago en bolívares.</p>
-</div>
-</div>
-<div>
-<a href="https://wa.me/584241817197?text=Hola%2C%20quiero%20instalar%20Starlink" style="display: inline-flex; align-items: center; background: #25D366; color: #04210F; font-weight: 600; font-size: 17px; text-decoration: none; padding: 14px 24px; border-radius: 999px">Instala tu Starlink hoy</a>
-</div>
-</div>
-</div>
-</section>
-
-<!-- Soporte técnico -->
-<section id="soporte" style="background: #060A18; border-top: 1px solid #16224A">
-<div style="max-width: 1240px; margin: 0 auto; padding: 88px 24px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
-<div style="flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
-<h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: clamp(2.4rem, 4.6vw, 3.8rem); line-height: 1; text-transform: uppercase">Soporte técnico y reparación de computadoras</h2>
-<p style="margin: 0; color: #B4C3E6; max-width: 30em">Confianza, seguridad y experiencia. Solución profesional para tu equipo, con diagnóstico gratuito y atención a domicilio.</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px">
-<div style="background: #0F1A3D; border: 1px solid #1E3474; border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
-<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#5B9BFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="1"></rect><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"></path></svg>
-<h3 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 23px">Reparación y reemplazo de componentes</h3>
-<p style="margin: 0; color: #A9B8DC; font-size: 15px">Solucionamos fallas y extendemos la vida útil de tu equipo.</p>
-</div>
-<div style="background: #0F1A3D; border: 1px solid #1E3474; border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
-<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#5B9BFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"></path><path d="M8.5 12l2.5 2.5 4.5-5"></path></svg>
-<h3 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 23px">Mantenimiento preventivo y correctivo</h3>
-<p style="margin: 0; color: #A9B8DC; font-size: 15px">Previene fallas y mantiene tu equipo siempre en óptimas condiciones.</p>
-</div>
-<div style="background: #0F1A3D; border: 1px solid #1E3474; border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
-<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#5B9BFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17a8 8 0 1 1 16 0"></path><path d="M12 17l4-5"></path><circle cx="12" cy="17" r="1"></circle></svg>
-<h3 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 23px">Optimización de rendimiento</h3>
-<p style="margin: 0; color: #A9B8DC; font-size: 15px">Mejoramos la velocidad para que tu equipo rinda al máximo.</p>
-</div>
-<div style="background: #0F1A3D; border: 1px solid #1E3474; border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
-<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#5B9BFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5l8-1v7H3z"></path><path d="M13 3.8L21 3v8h-8z"></path><path d="M3 13h8v7l-8-1z"></path><path d="M13 13h8v8l-8-1z"></path></svg>
-<h3 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 23px">Instalación de Windows y software</h3>
-<p style="margin: 0; color: #A9B8DC; font-size: 15px">Instalamos y configuramos los sistemas y programas que necesitas.</p>
-</div>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 10px">
-<span style="padding: 8px 16px; border-radius: 999px; border: 1px solid #3A4E9E; font-size: 15px">Atención a domicilio</span>
-<span style="padding: 8px 16px; border-radius: 999px; border: 1px solid #3A4E9E; font-size: 15px">Atención rápida</span>
-<span style="padding: 8px 16px; border-radius: 999px; border: 1px solid #3A4E9E; font-size: 15px">Diagnóstico gratuito</span>
-</div>
-<div>
-<a href="https://wa.me/584241817197?text=Hola%2C%20necesito%20soporte%20t%C3%A9cnico%20para%20mi%20computadora" style="display: inline-flex; align-items: center; background: #25D366; color: #04210F; font-weight: 600; font-size: 17px; text-decoration: none; padding: 14px 24px; border-radius: 999px">Pide tu diagnóstico gratuito</a>
-</div>
-</div>
-<div style="flex: 1 1 340px; min-width: 0; position: relative; display: flex; justify-content: center">
-<img loading="lazy" src="soporte.jpg" alt="Técnico de ACSECURECCS reparando la tarjeta madre de una computadora" style="width: 100%; max-width: 400px; height: auto; display: block; border-radius: 22px; border: 1px solid #1E3474">
-<div style="position: absolute; left: 0; bottom: 28px; background: #1440B8; border-radius: 16px; padding: 14px 20px; display: flex; flex-direction: column; align-items: center; line-height: 1; box-shadow: 0 16px 40px rgba(0,0,0,.45)">
-<span style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 56px">20+</span>
-<span style="font-size: 14px; font-weight: 600; padding-top: 6px">años de experiencia</span>
-</div>
-</div>
-</div>
-</section>
-
-<!-- Beneficios -->
-<section aria-label="Beneficios" style="background: #060A18; border-top: 1px solid #16224A">
-<div style="max-width: 1240px; margin: 0 auto; padding: 56px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 28px">
-<div style="display: flex; gap: 14px; align-items: flex-start">
-<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#5B9BFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"></path></svg>
-<div><div style="font-weight: 600">Atención rápida</div><div style="color: #A9B8DC; font-size: 15px">Respondemos y agendamos sin demoras.</div></div>
-</div>
-<div style="display: flex; gap: 14px; align-items: flex-start">
-<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#5B9BFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"></path><path d="M8.5 12l2.5 2.5 4.5-5"></path></svg>
-<div><div style="font-weight: 600">Equipos de alta calidad</div><div style="color: #A9B8DC; font-size: 15px">Venta e instalación de marcas confiables.</div></div>
-</div>
-<div style="display: flex; gap: 14px; align-items: flex-start">
-<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#5B9BFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h10l4 4v12H5z"></path><path d="M9 10h6"></path><path d="M9 14h4"></path><circle cx="16" cy="17" r="2"></circle></svg>
-<div><div style="font-weight: 600">Experiencia certificada</div><div style="color: #A9B8DC; font-size: 15px">Ingeniero especializado en redes y seguridad.</div></div>
-</div>
-<div style="display: flex; gap: 14px; align-items: flex-start">
-<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#5B9BFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"></path><rect x="3" y="14" width="4" height="6" rx="1.5"></rect><rect x="17" y="14" width="4" height="6" rx="1.5"></rect></svg>
-<div><div style="font-weight: 600">Soporte postventa</div><div style="color: #A9B8DC; font-size: 15px">Seguimos contigo después de la instalación.</div></div>
-</div>
-</div>
-</section>
-
-<!-- Cotizador -->
-<section id="contacto" class="cz">
-<div class="cont hero__fila">
-    <div class="hero__texto">
-      <h2>¿Qué necesitas resolver hoy?</h2>
-      <p>Marca lo que te interesa y abre la conversación en WhatsApp con el mensaje ya escrito. Más de 20 años de experiencia, con diagnóstico gratuito y atención a domicilio.</p>
-      <fieldset class="opciones">
-        <legend class="sr">Servicios que te interesan</legend>
-        <label class="op"><input type="checkbox" value="seguridad"><span class="op__caja"><b>Seguridad</b><small>Cámaras, acceso biométrico, cercos y alarmas</small></span></label>
-        <label class="op"><input type="checkbox" value="Wi‑Fi y redes"><span class="op__caja"><b>Wi‑Fi y redes</b><small>Cobertura total, cableado y diagnóstico</small></span></label>
-        <label class="op"><input type="checkbox" value="Starlink"><span class="op__caja"><b>Starlink</b><small>Instalación en casa o vehículo, pago en bolívares</small></span></label>
-        <label class="op"><input type="checkbox" value="soporte técnico"><span class="op__caja"><b>Soporte técnico</b><small>Reparación y mantenimiento, a domicilio</small></span></label>
-      </fieldset>
-      <div class="hero__acc">
-        <a id="enviar" class="btn" href="https://wa.me/584241817197?text=Hola%2C%20quiero%20una%20cotizaci%C3%B3n.">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.7-5A8.5 8.5 0 1 1 8 19.3L3 21z"/></svg>
-          Enviar por WhatsApp
-        </a>
-        <span>Respondemos sin demoras.</span>
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#061225" />
+    <title>ACSECURECCS · Seguridad, hogar inteligente y soporte técnico</title>
+    <meta
+      name="description"
+      content="Explora cámaras, accesos, cercos eléctricos, alarmas, hogar inteligente, redes Wi-Fi, Starlink, soporte y ensamblaje de PC. Cotiza por WhatsApp con ACSECURECCS."
+    />
+    <meta property="og:title" content="ACSECURECCS · Soluciones tecnológicas" />
+    <meta
+      property="og:description"
+      content="Recorre una casa, un local o una oficina en 3D. Prueba los equipos y elige qué quieres cotizar."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:image"
+      content="https://acsecureccs.netlify.app/seguridad.jpg"
+    />
+    <meta name="author" content="Yeah-Solutions" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2216%22 fill=%22%231F5BF0%22/%3E%3Cpath d=%22M16 13v13M11 26l5-14 5 14%22 stroke=%22white%22 stroke-width=%222.5%22 fill=%22none%22 stroke-linecap=%22round%22/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <script type="importmap">
+      { "imports": { "three": "./lib/three.module.js" } }
+    </script>
+  </head>
+  <body>
+    <svg class="sprites" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <symbol id="logo" viewBox="0 0 24 24">
+          <path
+            d="M8 21l4-13 4 13M9.5 17h5M12 9v12M8.4 4.2a5.1 5.1 0 0 0 0 7.4m7.2-7.4a5.1 5.1 0 0 1 0 7.4M5.9 1.6a8.7 8.7 0 0 0 0 12.7M18.1 1.6a8.7 8.7 0 0 1 0 12.7"
+          />
+          <circle cx="12" cy="8" r="1.3" fill="currentColor" />
+        </symbol>
+        <symbol id="arr" viewBox="0 0 24 24">
+          <path d="M3 12h18M13 4l8 8-8 8" />
+        </symbol>
+        <symbol id="cube" viewBox="0 0 24 24">
+          <path d="M12 2 2.8 7v10L12 22l9.2-5V7L12 2ZM3 7l9 5 9-5M12 12v10" />
+        </symbol>
+        <symbol id="lens" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="10" />
+          <circle cx="12" cy="12" r="5.5" />
+          <path d="M9 12a3 3 0 0 1 3-3" />
+        </symbol>
+        <symbol id="moon" viewBox="0 0 24 24">
+          <path d="M21 13A9 9 0 1 1 11 3a8 8 0 0 0 10 10Z" />
+        </symbol>
+        <symbol id="sun" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="4.5" />
+          <path
+            d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"
+          />
+        </symbol>
+        <symbol id="sound" viewBox="0 0 24 24">
+          <path
+            d="M3 9h4l5-5v16l-5-5H3zM16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"
+          />
+        </symbol>
+        <symbol id="mute" viewBox="0 0 24 24">
+          <path d="M3 9h4l5-5v16l-5-5H3zM16 10l5 5m0-5-5 5" />
+        </symbol>
+        <symbol id="close" viewBox="0 0 24 24">
+          <path d="M5 5l14 14M5 19 19 5" />
+        </symbol>
+        <symbol id="rotate" viewBox="0 0 24 24">
+          <path
+            d="M6 6.5C3.6 7.5 2 9 2 11c0 3.5 4 5.8 10 5.8S22 14.5 22 11c0-2.9-3.7-5.6-10-5.6M15 2l-3.5 3.4L15 9"
+          />
+        </symbol>
+        <symbol id="check" viewBox="0 0 24 24">
+          <path d="m4 12 5 5L20 6" />
+        </symbol>
+        <symbol id="item-0" viewBox="0 0 24 24">
+          <path
+            d="M3 4h12v6H3z M15 6l6-2v6l-6-2M9 10v3l3 4h6m0-3v6"
+            transform="rotate(12 12 12) translate(0 1)"
+          />
+        </symbol>
+        <symbol id="item-1" viewBox="0 0 24 24">
+          <path
+            d="M2 8a15 15 0 0 1 20 0M5 12a10.6 10.6 0 0 1 14 0M8 16a6.3 6.3 0 0 1 8 0M12 20h.01"
+          />
+        </symbol>
+        <symbol id="item-2" viewBox="0 0 24 24">
+          <path
+            d="M4 5a10.6 10.6 0 0 0 15 15ZM9.5 18 7 21h9M12 12l4-4m-2-5a7 7 0 0 1 7 7"
+          />
+        </symbol>
+        <symbol id="item-3" viewBox="0 0 24 24">
+          <rect x="2" y="4" width="20" height="13" rx="2" />
+          <path d="M12 17v4M8 21h8" />
+        </symbol>
+        <symbol id="item-4" viewBox="0 0 24 24">
+          <rect x="2" y="5" width="20" height="14" rx="2" />
+          <path d="M2 10h20M6 15h4" />
+        </symbol>
+        <symbol id="item-5" viewBox="0 0 24 24">
+          <path
+            d="M5 19v-5a7 7 0 1 1 14 0v5M3 20h18M9 14a3 3 0 0 1 2-3m1-9v1M3 5l1 1m16 0 1-1"
+          />
+        </symbol>
+        <symbol id="item-6" viewBox="0 0 24 24">
+          <path
+            d="M3 10a9.2 9.2 0 0 1 18 1m-18 3v2M6 19c2-4-1-8 3-11a5 5 0 0 1 8 4l1 7M12 11c0 4 0 7-2 10M14 17l1 4M21 14v1"
+          />
+        </symbol>
+        <symbol id="item-7" viewBox="0 0 24 24">
+          <path d="M14 2 4 14h7l-1 8L21 9h-8Z" />
+        </symbol>
+        <symbol id="item-8" viewBox="0 0 24 24">
+          <path
+            d="M2 11 12 2l10 9M5 9v12h14V9M8.5 13a5.3 5.3 0 0 1 7 0M10.5 15.4a2.3 2.3 0 0 1 3 0M12 18h.01"
+          />
+        </symbol>
+        <symbol id="item-9" viewBox="0 0 24 24">
+          <rect x="5" y="2" width="14" height="20" rx="2" />
+          <path d="M9 6h6M9 9h2" />
+          <circle cx="12" cy="15.5" r="3" />
+        </symbol>
+        <symbol id="eye" viewBox="0 0 24 24">
+          <path d="M2 12Q6 5 12 5T22 12Q18 19 12 19T2 12Z" />
+          <circle cx="12" cy="12" r="3" />
+        </symbol>
+        <symbol id="eye-off" viewBox="0 0 24 24">
+          <path
+            d="M3 3L21 21M5 8Q3 10 2 12Q6 19 12 19Q15 19 16 18M9 5Q17 4 22 12L20 15M10 10a3 3 0 0 0 4 4"
+          />
+        </symbol>
+      </defs>
+    </svg>
+    <header>
+      <button id="brand" aria-label="ACSECURECCS · Volver al inicio">
+        <span
+          ><svg><use href="#logo" /></svg></span
+        >ACSECURECCS
+      </button>
+      <a id="switch" href="#espacio"
+        ><svg><use href="#cube" /></svg> Maqueta 3D</a
+      >
+      <button class="primary" id="quote">
+        Cotizar<span class="wide">por WhatsApp</span
+        ><svg class="out"><use href="#arr" /></svg>
+      </button>
+    </header>
+    <main id="film">
+      <div id="frames" aria-hidden="true">
+        <div class="frame">
+          <img alt="" src="./media/0.webp" fetchpriority="high" />
+        </div>
+        <div class="frame"><img alt="" src="./media/1.webp" /></div>
+        <div class="frame">
+          <img alt="" src="./media/2.webp" />
+          <div id="waves"><i></i><i></i><i></i></div>
+        </div>
+        <div class="frame">
+          <img alt="" src="./media/3.webp" />
+          <div id="sky"></div>
+        </div>
+        <div class="frame"><img alt="" src="./media/4.webp" /></div>
       </div>
-    </div>
-
-    <div class="tel" aria-hidden="false">
-      <div class="tel__pantalla">
-        <div class="tel__barra"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v12"/><path d="M8 21l4-12 4 12"/><path d="M8.5 5.5a5 5 0 0 1 7 0"/><path d="M6 3a8.5 8.5 0 0 1 12 0"/></svg></span><div><b>ACSECURECCS</b><small>Soluciones tecnológicas</small></div></div>
-        <div class="tel__chat"><div class="burbuja"><span id="mensaje" aria-live="polite">Hola, quiero una cotización.</span><small>Así llegará tu mensaje</small></div></div>
-        <div class="tel__pie">Solo se abre WhatsApp: tú decides si lo envías.</div>
+      <div id="scroll" aria-hidden="true"></div>
+      <div id="iris" aria-hidden="true"></div>
+      <div class="caption" id="story" aria-live="polite"></div>
+      <footer id="rail">
+        <nav aria-label="Servicios">
+          <button data-step="1">Seguridad</button
+          ><button data-step="2">Wi-Fi</button
+          ><button data-step="3">Starlink</button
+          ><button data-step="4">Soporte</button
+          ><button data-open="9" aria-label="Ensamblaje de PC">
+            <span class="expanded">Armar&nbsp;</span>PC</button
+          ><button data-open="8" aria-label="Hogar inteligente">
+            Hogar<span class="expanded">&nbsp;inteligente</span>
+          </button>
+        </nav>
+        <div class="tools">
+          <button aria-label="Activar sonido" id="audio" class="icon">
+            <svg><use href="#mute" /></svg>
+          </button>
+          <button aria-label="Capítulo anterior" id="prev" class="icon ring">
+            <svg class="back"><use href="#arr" /></svg>
+          </button>
+          <button aria-label="Entrar a la maqueta" id="next" class="icon ring">
+            <svg><use href="#arr" /></svg>
+          </button>
+        </div>
+      </footer>
+    </main>
+    <main id="model" hidden>
+      <div id="stage" role="group" aria-label="Maqueta interactiva">
+        <canvas
+          tabindex="0"
+          aria-label="Usa las flechas para girar la maqueta"
+        ></canvas
+        ><img alt="Vista de la maqueta" id="still" hidden />
+        <div id="pins"></div>
+        <button id="operate" hidden>
+          <span id="receiver" aria-hidden="true">
+            <canvas id="scanner" width="800" height="800"></canvas>
+            <span id="osd"
+              ><span>CAM 01 · SIMULACIÓN</span><span id="timecode"></span
+            ></span>
+          </span>
+          <span id="feedback" aria-live="polite"></span>
+        </button>
       </div>
+      <div id="info" class="caption">
+        <div id="intro">
+          <h1>¿Qué quieres <br />proteger?</h1>
+          <div
+            class="tabs"
+            id="space"
+            role="group"
+            aria-label="Tipo de espacio"
+          >
+            <button>Casa</button><button>Local</button><button>Oficina</button>
+          </div>
+          <p id="help">Toca un punto para probar el equipo.</p>
+        </div>
+        <div id="detail" hidden>
+          <button id="return">
+            <svg class="back"><use href="#arr" /></svg>Volver a la maqueta
+          </button>
+          <h2 tabindex="-1"></h2>
+          <select
+            id="supportCase"
+            aria-label="Caso de soporte técnico"
+            hidden
+          ></select>
+          <p id="explain" aria-live="polite"></p>
+          <div id="tryActions">
+            <button id="run" class="primary"></button>
+            <button id="other" hidden></button>
+          </div>
+          <button id="include" data-add="0"></button>
+        </div>
+      </div>
+      <footer id="modelFoot">
+        <div class="tools">
+          <button class="icon ring" id="spin" aria-label="Girar maqueta">
+            <svg><use href="#rotate" /></svg>
+          </button>
+          <span id="dragHint">Arrastra para girar</span>
+          <div id="pick" hidden>
+            <button class="icon ring" id="earlier" aria-label="Equipo anterior">
+              <svg class="back"><use href="#arr" /></svg>
+            </button>
+            <span id="number"></span>
+            <button class="icon ring" id="later" aria-label="Equipo siguiente">
+              <svg><use href="#arr" /></svg>
+            </button>
+          </div>
+          <button
+            class="icon ring"
+            id="clean"
+            aria-label="Ocultar puntos"
+            title="Ocultar puntos"
+            aria-pressed="false"
+          >
+            <svg><use href="#eye" /></svg>
+          </button>
+          <button class="icon ring" id="night" aria-label="Ver de día">
+            <svg><use href="#sun" /></svg>
+          </button>
+        </div>
+        <button id="review">
+          Ver mi selección <span id="count" hidden></span
+          ><svg><use href="#arr" /></svg>
+        </button>
+      </footer>
+    </main>
+    <small id="powered">Powered by <strong>Yeah-Solutions</strong></small>
+    <div id="scrub" hidden>
+      <button id="rewind" aria-label="Retroceder al lente">
+        <svg class="back"><use href="#arr" /></svg>
+      </button>
+      <button id="land">
+        Entrar <svg><use href="#arr" /></svg>
+      </button>
     </div>
-  </div>
-</section>
-
-<!-- Contacto -->
-<footer style="background: #04070F; border-top: 1px solid #16224A">
-<div style="max-width: 1240px; margin: 0 auto; padding: 26px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; color: #8A9AC0; font-size: 14px">
-<span>© 2026 ACSECURECCS · Soluciones tecnológicas · <a href="https://instagram.com/acsecureccs" style="color: #7FB2FF">Instagram @acsecureccs</a></span>
-<span>Powered by <span style="color: #C9D6F5; font-weight: 600">Yeah-Solutions</span></span>
-</div>
-</footer>
-
-</div>
-<script>
-(function(){
-  var marcas=document.querySelectorAll('.opciones input'),msg=document.getElementById('mensaje'),btn=document.getElementById('enviar');
-  function texto(){
-    var s=[].filter.call(marcas,function(i){return i.checked}).map(function(i){return i.value});
-    var lista=s.length>1?s.slice(0,-1).join(', ')+' y '+s[s.length-1]:s[0]||'';
-    return lista?'Hola, quiero una cotización de '+lista+'.':'Hola, quiero una cotización.';
-  }
-  function act(){var t=texto();msg.textContent=t;btn.href='https://wa.me/584241817197?text='+encodeURIComponent(t)}
-  [].forEach.call(marcas,function(i){i.addEventListener('change',act)});
-})();
-</script>
-</body>
+    <dialog aria-labelledby="title">
+      <div class="top">
+        <h2 id="title">Tu cotización</h2>
+        <button id="dismiss" aria-label="Cerrar" class="icon ring">
+          <svg><use href="#close" /></svg>
+        </button>
+      </div>
+      <div class="sheet">
+        <div class="tabs" id="type" role="group" aria-label="Tipo de espacio">
+          <button>Casa</button><button>Local</button><button>Oficina</button>
+        </div>
+        <div class="checks"></div>
+        <label for="notes">¿Algo más que debamos saber?</label>
+        <textarea
+          id="notes"
+          rows="2"
+          placeholder="Por ejemplo, tengo dos entradas."
+          maxlength="380"
+        ></textarea>
+        <div class="summary">
+          <strong>Tu mensaje</strong>
+          <p id="message" aria-live="polite"></p>
+        </div>
+        <a
+          class="instagram"
+          href="https://instagram.com/acsecureccs"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Instagram @acsecureccs <svg class="out"><use href="#arr" /></svg
+        ></a>
+      </div>
+      <div class="checkout">
+        <a class="primary" id="send" target="_blank" rel="noopener noreferrer"
+          >Abrir WhatsApp <svg class="out"><use href="#arr" /></svg
+        ></a>
+        <small id="selectionInfo">Podrás revisarlo antes de enviarlo.</small>
+      </div>
+    </dialog>
+    <img id="materials" alt="" src="./media/5.webp" hidden />
+    <noscript>
+      <style>
+        header,
+        main {
+          display: none !important;
+        }
+        .contact {
+          margin: 12vh auto;
+          width: min(88%, 36rem);
+        }
+        .contact p {
+          margin: 1em 0;
+        }
+      </style>
+      <section class="contact">
+        <h1>ACSECURECCS</h1>
+        <p>
+          Seguridad, redes Wi-Fi, Starlink, hogar inteligente, soporte técnico y
+          ensamblaje de PC.
+        </p>
+        <p>
+          Activa JavaScript para explorar la maqueta 3D o contáctanos
+          directamente.
+        </p>
+        <a href="https://wa.me/584241817197" class="primary"
+          >WhatsApp 0424 181 71 97</a
+        >
+      </section>
+    </noscript>
+    <script src="./app.js" type="module"></script>
+  </body>
 </html>
